@@ -25,7 +25,8 @@ function asheader_shortcode($atts = array(), $content = null, $tag = '') {
 
 	$o = '<div class="asheader-box">';
 		$o .= 'By <a href="' . esc_html($wp_atts['url']) . '">' . esc_html($wp_atts['name']) . '</a><br />';
-		$o .= 'Last Updated: ' . get_the_modified_date() . '<br /><br />';
+		$o .= 'Created: ' . get_the_date() . '<br />';
+		$o .= 'Last Updated: ' . get_the_modified_date() . '<br />';
 	$o .= '</div>';
 
 	return $o;
